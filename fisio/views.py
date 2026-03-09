@@ -17,10 +17,10 @@ from django.views.decorators.csrf import requires_csrf_token
 from django.utils.timezone import now
 from django.urls import reverse_lazy
 
-from reportlab.lib.pagesizes import letter, A4
-from reportlab.lib.units import inch
-from reportlab.lib.utils import ImageReader
-from reportlab.pdfgen import canvas
+# from reportlab.lib.pagesizes import letter, A4
+# from reportlab.lib.units import inch
+# from reportlab.lib.utils import ImageReader
+# from reportlab.pdfgen import canvas
 
 from FISIOEMA import settings
 from .models import (
